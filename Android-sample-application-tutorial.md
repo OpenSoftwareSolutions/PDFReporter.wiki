@@ -8,7 +8,7 @@ This tutorial shows how to run the build and run the [Android Sample](https://pl
 Android Studio can be downloaded at this [location](http://developer.android.com/sdk/index.html)
 
 # Instructions
-* Go the the [Sample App](https://sourceforge.net/projects/pdfreporter/files/Sample-app/)file section:
+* Go the the [Sample App](https://sourceforge.net/projects/pdfreporter/files/Sample-app/) file section:
 * Select Android and download "android-sample-project.zip" 
 * Extract the contents of this zip file to a local directory
 * Open Android Studio or IntelliJ IDEA
