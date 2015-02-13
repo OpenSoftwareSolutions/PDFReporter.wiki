@@ -1,4 +1,4 @@
-# iOS sample application tutorial
+# Tutorial
 This tutorial shows how to run the build and run the [iOS Sample](https://itunes.apple.com/us/app/pdfreporter/id731936309) application on your computer.
 
 # Requirements
