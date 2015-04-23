@@ -1,7 +1,7 @@
 # Supported Report Designer
 
 ## PDFReporter Studio
-* [Original documentation](http://community.jaspersoft.com/documentation/ireport-ultimate-guide)
+* [Original documentation](https://sourceforge.net/projects/pdfreporterstudio/files/pdfreporter-studio-uses-jaspersoft-studio-user-guide.pdf)
 * PDFReporter Studio [download location](http://sourceforge.net/projects/pdfreporterstudio/)
 
 ## iReport Designer from JasperSoft
@@ -12,4 +12,4 @@
 ## JasperSoft Studio from JasperSoft
 * [Original documentation](http://community.jaspersoft.com/system/files/restricted-docs/jaspersoft-studio-user-guide.pdf)
 * JasperSoft Studio [download location](http://sourceforge.net/projects/jasperstudio/)
-* [Supported by PDFReporter documentation](http://sourceforge.net/projects/pdfreporter/files/ireport-ultimate-supported-by-pdfreporter-guide.pdf)
+* [Supported by PDFReporter documentation](https://sourceforge.net/projects/pdfreporterstudio/files/pdfreporter-studio-uses-jaspersoft-studio-user-guide.pdf)
