@@ -2,8 +2,9 @@
 The connector it self is [here](https://github.com/OpenSoftwareSolutions/bonita-connector-pdfreporter).
 
 ## Dependencies 
-* pdfreporter-java-desktop-bundle
-* commons-io
+* pdfreporter-java-desktop-bundle 1.1.5
+* commons-io 2.4
+* iText 2.1.7
 
 ## Connector zip
 Check out or download the [connector](https://github.com/OpenSoftwareSolutions/bonita-connector-pdfreporter) run maven in the root directory (mvm clean install).
