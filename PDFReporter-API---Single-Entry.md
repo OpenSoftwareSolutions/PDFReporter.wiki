@@ -3,7 +3,7 @@ The single point of entry into the PDFReporter library for desktop and Android i
 
     org.oss.pdfreporter.PdfReporter
 
-## Usage scenarios 
+## Scenarios 
 
 ### JSON
 
