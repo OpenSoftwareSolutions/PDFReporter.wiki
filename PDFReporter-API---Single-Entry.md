@@ -53,5 +53,67 @@ The single point of entry into the PDFReporter library for desktop and Android i
 	return new PdfReporter(jrxml, outputPath(PDF_OUTPUT_FOLDER), getFilenameFromJrxml(jrxml));
 	}
 
+### Configuration
+#### The class 
+
+    DefaultIRegistryExtensionsRegistryFactory
+
+is the registry for implementations that can be substituted based on platform and and even if another for example another xml library for parsing should be used.
+Here the implementation of such a class:
+
+    public class DefaultIRegistryExtensionsRegistryFactory implements ExtensionsRegistryFactory {
+        private final static Logger logger = 
+        Logger.getLogger(DefaultIRegistryExtensionsRegistryFactory.class.getName());
+        private static boolean isInitialized = false;
+
+	@Override
+	public ExtensionsRegistry createRegistry(String registryId,
+			JRPropertiesMap properties) {
+		initializeIRegistry();
+		return new NullExtensionsRegistry();
+	}
+
+	private static class NullExtensionsRegistry implements ExtensionsRegistry {
+
+		@Override
+		public <T> List<T> getExtensions(Class<T> extensionType) {
+			return null;
+		}
+	}
+
+	synchronized private void initializeIRegistry() {
+		if (!isInitialized) {
+			Logger.getLogger("").setLevel(Level.FINEST);
+			XmlParserFactory.registerFactory();
+			NetFactory.registerFactory();
+			SimpleFormatFactory.registerFactory();
+			DefaultFormatFactory.registerFactory();
+			FallbackFormatFactory.registerFactory();
+			JsonDataSourceFactory.registerFactory();
+			BeansFactory.registerFactory();
+			FontFactory.registerFactory();
+			ImageFactory.registerFactory();
+			GeometryFactory.registerFactory();
+			PdfFactory.registerFactory();
+			isInitialized = true;
+			logger.info("Initialized IRegistry");
+		}
+	}
+
+}
+
+#### Properties
+All properties should be provided in a folder so that the PDFReporter library will find them.
+
+##### default.jasperreports.properties
+All default settings that comes with a typical installation.
+You will find examples at the project pdfreporter-testdata or at our [connector for bonitasoft](https://github.com/OpenSoftwareSolutions/bonita-connector-pdfreporter).
+ 
+##### jasperreports_extension.properties
+Basically any extension like the configuration class from above and any font that need to be shipped with the app.
+
+
+ 
+
 
 # iOS API (coming soon)
