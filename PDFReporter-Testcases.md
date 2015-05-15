@@ -9,3 +9,9 @@ You will find jrxml file examples, data sources and configurations in "pdfreport
 ## Java desktop tests
 
     test.org.oss.pdfreporter.DesktopExporterTest
+
+## Android tests
+In the project "pdfreporter-android-sample" there is a complete setup of a Android sample with reports.
+
+    org.oss.pdfreporter.android.ReportTestRunner
+
