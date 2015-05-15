@@ -39,19 +39,33 @@ The single point of entry into the PDFReporter library for desktop and Android i
 	.addEncryption(true, "pdfreporter", "reports", IDocument.PERMISSION_COPY | IDocument.PERMISSION_PRINT)
 	.exportPdf();
 
-### Resource handling
+### Resource handling - variant 1
  
     PdfReporter getExporter(String jrxml, String reportFolder, String extraFolder) {
-	RepositoryManager repo = RepositoryManager.getInstance();
-	repo.setDefaultResourceFolder(inputPath(JRXML_RESOURCE_FOLDER));
-	repo.setDefaulReportFolder(
-              inputPath(JRXML_REPORT_FOLDER + RepositoryManager.PATH_DELIMITER + reportFolder));
-	if (null != extraFolder) {
-	    repo.addExtraReportFolder(
-                 inputPath(JRXML_REPORT_FOLDER + RepositoryManager.PATH_DELIMITER + extraFolder));
+        RepositoryManager repo = PdfReporter.getRepositoryManager();
+        repo.reset();
+        repo.setDefaultResourceFolder(resourceFolder);
+        repo.setDefaulReportFolder(rootFolder + RepositoryManager.PATH_DELIMITER + "jrxml" +        RepositoryManager.PATH_DELIMITER + reportFolder);
+        if (null != extraFolder) {
+            repo.addExtraReportFolder(resourceFolder + RepositoryManager.PATH_DELIMITER + extraFolder);
+        }
+        repo.addExtraReportFolder(resourceFolder);
+        return new PdfReporter(jrxmlPath, getOuputPdfFolder(), getFilenameFromJrxml(jrxmlPath));
 	}
-	repo.addExtraReportFolder(inputPath(XML_DATASOURCE_FOLDER));
-	return new PdfReporter(jrxml, outputPath(PDF_OUTPUT_FOLDER), getFilenameFromJrxml(jrxml));
+
+### Resource handling - variant 2
+
+    PdfReporter getExporter(String jrxml, String reportFolder, String extraFolder) {
+	    RepositoryManager repo = RepositoryManager.getInstance();
+	    repo.setDefaultResourceFolder(inputPath(JRXML_RESOURCE_FOLDER));
+	    repo.setDefaulReportFolder(
+              inputPath(JRXML_REPORT_FOLDER + RepositoryManager.PATH_DELIMITER + reportFolder));
+	    if (null != extraFolder) {
+	        repo.addExtraReportFolder(
+                 inputPath(JRXML_REPORT_FOLDER + RepositoryManager.PATH_DELIMITER + extraFolder));
+	    }
+	    repo.addExtraReportFolder(inputPath(XML_DATASOURCE_FOLDER));
+	    return new PdfReporter(jrxml, outputPath(PDF_OUTPUT_FOLDER), getFilenameFromJrxml(jrxml));
 	}
 
 ### Configuration
