@@ -26,6 +26,14 @@ The single point of entry into the PDFReporter library for desktop and Android i
 			.exportPdf();
 
 
+### XML with Subreport XML Document
+
+    getExporter(DESIGN_REPORT_CUSTOMERS, "xmldatasource","extra-fonts")
+		.setXmlSource(XML_DATA_NORTHWIND, XPATH_DATA_NORTHWIND_CUSTOMERS)
+		.addSubReportXMLDocument(XML_DATA_NORTHWIND)
+		.addXMLParams("yyyy-MM-dd", "#,##0.##", Locale.ENGLISH, Locale.US)
+		.exportPdf();
+
 ### Multilanguage
 
     getExporter(DESIGN_REPORT_I18N, "i18n")
