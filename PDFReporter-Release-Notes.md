@@ -4,7 +4,7 @@ The most of the changes are tracked on the [milestones](https://sourceforge.net/
 ## Current milestone
 see [1.3.0 milestone](https://sourceforge.net/p/pdfreporter/tickets/milestone/1.3.0/)
 
-## Release 1.2.1 Snapshot
+## 1.2.1 Snapshot
 * [tutorial java / desktop](https://sourceforge.net/p/pdfreporter/tickets/36/)
 * [libjre_emul.a, libguava.a, remove from history --> add during build](https://sourceforge.net/p/pdfreporter/tickets/35/)
 * [new Expression Language - JSHuntingYard](https://sourceforge.net/p/pdfreporter/tickets/34/)
