@@ -2,7 +2,7 @@
 The connector it self is [here](https://github.com/OpenSoftwareSolutions/bonita-connector-pdfreporter).
 
 ## Dependencies 
-* pdfreporter-java-desktop-bundle 1.1.5
+* pdfreporter-java-desktop-bundle 1.2.0 Snapshot
 * commons-io 2.4
 * iText 2.1.7
 
