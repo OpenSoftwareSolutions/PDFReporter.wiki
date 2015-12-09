@@ -141,6 +141,9 @@ Basically any extension like the configuration class from above and any font tha
 
 # iOS API 
 
+### Foo
+   ddd
+
 ### XML
 
 `[ReportExporter exportReportToPdf:_reporterConfiguration.outputPdfFilePath withJrxml:_reporterConfiguration.jrxmlFileName withResourceFolders:_reporterConfiguration.resourceFolders withXml:_reporterConfiguration.dataSourceFileName andXPath:_reporterConfiguration.selectExpression withParameters:_reporterConfiguration.exportParameters withSubreports:_reporterConfiguration.subreportsDefinition];`
