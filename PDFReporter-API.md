@@ -139,4 +139,16 @@ Basically any extension like the configuration class from above and any font tha
  
 
 
-# iOS API (coming soon)
+# iOS API 
+
+### XML
+
+[ReportExporter exportReportToPdf:_reporterConfiguration.outputPdfFilePath withJrxml:_reporterConfiguration.jrxmlFileName withResourceFolders:_reporterConfiguration.resourceFolders withXml:_reporterConfiguration.dataSourceFileName andXPath:_reporterConfiguration.selectExpression withParameters:_reporterConfiguration.exportParameters withSubreports:_reporterConfiguration.subreportsDefinition];
+
+### SQL
+
+[ReportExporter exportReportToPdf:_reporterConfiguration.outputPdfFilePath withJrxml:_reporterConfiguration.jrxmlFileName withResourceFolders:_reporterConfiguration.resourceFolders andSqlite3:_reporterConfiguration.dataSourceFileName withParameters:_reporterConfiguration.exportParameters withSubreports:_reporterConfiguration.subreportsDefinition];
+
+### No Datasource
+
+[ReportExporter exportReportToPdf:_reporterConfiguration.outputPdfFilePath withJrxml:_reporterConfiguration.jrxmlFileName withResourceFolders:_reporterConfiguration.resourceFolders withParameters:_reporterConfiguration.exportParameters withSubreports:_reporterConfiguration.subreportsDefinition];
