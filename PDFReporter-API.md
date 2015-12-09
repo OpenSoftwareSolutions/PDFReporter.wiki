@@ -139,7 +139,8 @@ Basically any extension like the configuration class from above and any font tha
 
 
 # iOS API 
-
+Create a ReporterConfiguration object then call setSqlSource or setXmlSource. Optionally call addExportParameterValue, addSubreport or addEncryption then call PDFReporter.exportPdf(reporterConfiguration). 
+The code snipets below show how the ReporterConfiguration is used to call the ReportExporter directly.
 
 ### XML
 
@@ -166,3 +167,6 @@ Basically any extension like the configuration class from above and any font tha
     withResourceFolders:_reporterConfiguration.resourceFolders 
     withParameters:_reporterConfiguration.exportParameters 
     withSubreports:_reporterConfiguration.subreportsDefinition];
+
+### JSON
+(coming soon)
