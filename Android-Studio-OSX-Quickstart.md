@@ -10,6 +10,6 @@
 * select existing project `pdfreporter-android`
 * follow the instructions to download all dependencies
 * run project pdf reporter-android-sample
-* install a virtual device (we use Nexus_5_API_22 in this sample)
+* install a virtual device (we use **Nexus_5_API_22** in this sample)
 * attach device: `hdiutil attach ~/.android/avd/Nexus_5_API_22.avd/sdcard.img`
 * generate report on device and see pdf in `/Volumes/SDCARD/Android/data/org.oss.pdfreporter.android/files/`
