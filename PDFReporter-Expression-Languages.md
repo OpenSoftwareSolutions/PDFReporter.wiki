@@ -1,5 +1,8 @@
 # Supported Expression Languages
 
+## JavaScript
+You can use now JavaScript on Android and iOS as expression language.
+
 ## JEval
 Documentation and sources are found [here](http://jeval.sourceforge.net).
 The PDFReporter has extended the JEval library so that multi language can be supported and also converting of data types, since JEval passes all arguments as strings.
